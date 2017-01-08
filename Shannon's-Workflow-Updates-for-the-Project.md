@@ -7,3 +7,4 @@ _This is (a temporary? place) where **Shannon** will add information about what 
 * Integrated Trello into new private Slack channel `project3_csf`
 * Added individual deliverables to cards in Github [repository project tab](https://github.com/kdanae89/Coffee-Shop-Finder/projects/1).
 * This Wiki
+* Added MVP Checklist Page to Wiki
