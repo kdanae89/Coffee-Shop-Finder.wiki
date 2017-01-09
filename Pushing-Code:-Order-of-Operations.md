@@ -14,7 +14,7 @@
 
 1. create pull request
 
-1. merge 
+1.  wait for someone to merge 
 
 1. git status
 
