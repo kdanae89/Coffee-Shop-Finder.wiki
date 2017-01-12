@@ -13,8 +13,8 @@
 
 ### 🔴 Mandatory to pass: MVP - minimum viable product
 
-- [] A working full-stack application, built by you & your group members
-- [] Use the MEAN stack : Mongo, Express, Angular, Node
+- [ ] A working full-stack application, built by you & your group members
+- [ ] Use the MEAN stack : Mongo, Express, Angular, Node
 - [x] You app should consume an API (your own, a third party, or both)
 - [x] A git repository hosted on Github, with a link to your hosted project, and frequent commits dating back to the very beginning of the project. Commit early, commit often
 - [x] At least one Github commit per day
